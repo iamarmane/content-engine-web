@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Content Engine | Industrial Signal Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Space Grotesk', sans-serif; background-color: #020617; color: #f8fafc; }
+        .text-tech { color: #38bdf8; }
+        .border-tech { border-color: rgba(56, 189, 248, 0.1); }
+        .grid-bg { background-image: radial-gradient(rgba(56, 189, 248, 0.1) 1px, transparent 1px); background-size: 40px 40px; }
+        .code-window { background: #0f172a; border: 1px solid rgba(56, 189, 248, 0.1); border-radius: 12px; }
+    </style>
+</head>
+<body class="grid-bg">
+
+    <!-- Header -->
+    <header class="p-10 flex justify-between items-center max-w-7xl mx-auto">
+        <div class="flex items-center gap-3">
+            <div class="w-8 h-8 bg-tech rounded-sm flex items-center justify-center font-bold text-slate-900">N</div>
+            <span class="text-xl font-bold tracking-tighter uppercase">Content Engine</span>
+        </div>
+        <div class="text-[10px] tracking-[0.3em] font-mono text-slate-500 uppercase">
+            System Status: <span class="text-emerald-500">Operational</span>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <main class="max-w-7xl mx-auto px-10 pt-16 pb-32 grid md:grid-cols-2 gap-20 items-center">
+        <div>
+            <h1 class="text-6xl md:text-7xl font-bold tracking-tighter mb-8 leading-[0.9]">
+                Scouting <br> <span class="text-tech">Industrial Friction.</span>
+            </h1>
+            <p class="text-lg text-slate-400 leading-relaxed mb-10 max-w-md">
+                Our automated engine scours "un-sexy" industries for systemic bottlenecks, delivering data-backed business opportunities in real-time.
+            </p>
+            <div class="flex gap-4">
+                <div class="bg-tech/10 border border-tech/20 px-6 py-3 rounded-full text-tech text-xs font-bold uppercase tracking-widest">Logistics</div>
+                <div class="bg-tech/10 border border-tech/20 px-6 py-3 rounded-full text-tech text-xs font-bold uppercase tracking-widest">Legal</div>
+                <div class="bg-tech/10 border border-tech/20 px-6 py-3 rounded-full text-tech text-xs font-bold uppercase tracking-widest">GovTech</div>
+            </div>
+        </div>
+        
+        <div class="code-window p-8 shadow-2xl relative">
+            <div class="absolute -top-3 -left-3 bg-tech text-slate-900 px-3 py-1 rounded text-[10px] font-bold">LIVE_SCAN</div>
+            <div class="font-mono text-xs space-y-2">
+                <p class="text-slate-500">// Nexus Scraper v0.1-Alpha</p>
+                <p class="text-emerald-400">Fetching https://reddit.com/r/logistics...</p>
+                <p class="text-tech">Signal Detected: "Manual Invoice Bottleneck"</p>
+                <p class="text-slate-300">"Every month we spend 40 hours on manual data entry from paper BOLs..."</p>
+                <div class="pt-4 border-t border-slate-800 mt-4">
+                    <p class="text-amber-400">Distilling Opportunity Card...</p>
+                    <p class="text-white bg-slate-800 p-2 rounded">Target: Freight Forwarders<br>Solution: AI Document Parser<br>Est. Savings: ₹1.2L/mo</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Features -->
+    <section class="max-w-7xl mx-auto px-10 py-20 border-t border-slate-900">
+        <div class="grid md:grid-cols-3 gap-12">
+            <div>
+                <span class="text-tech font-mono text-xs">01/</span>
+                <h3 class="text-xl font-bold mt-4 mb-2">Hybrid Cloud Inference</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Leveraging local muscle (Ollama) and cloud brains (Gemini Cluster) for high-volume analysis without token limits.</p>
+            </div>
+            <div>
+                <span class="text-tech font-mono text-xs">02/</span>
+                <h3 class="text-xl font-bold mt-4 mb-2">Sentiment Extraction</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Our NLP layer identifies frustration signals in forums and feeds where legacy industries express pain points.</p>
+            </div>
+            <div>
+                <span class="text-tech font-mono text-xs">03/</span>
+                <h3 class="text-xl font-bold mt-4 mb-2">Rapid Content Pipeline</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Converting research into multi-platform drafts (LinkedIn, X, Newsletter) for immediate industry positioning.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 text-center opacity-50">
+        <p class="text-[10px] font-mono tracking-[0.5em] uppercase">Nexus // Content Intelligence Engine // v2026</p>
+    </footer>
+
+</body>
+</html>
